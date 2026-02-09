@@ -1,0 +1,129 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-image: url(./img/snow_winter_trees.jpg);
+  background-size: cover;
+  border: 3px solid red;
+  border-radius: 10px;
+}
+
+div {
+  border: 3px solid red;
+  border-radius: 10px;
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  border: 3px solid black;
+  border-radius: 10px;
+  height: 5vh;
+  margin: 5px;
+}
+h1 {
+  text-align: center;
+}
+
+main {
+  border: 3px solid red;
+  border-radius: 10px;
+}
+
+article {
+  border: 3px solid red;
+  border-radius: 10px;
+  margin: 5px;
+}
+
+aside {
+  border: 3px solid red;
+  border-radius: 10px;
+  margin: 5px;
+  display: none;
+}
+
+nav {
+  border: 3px solid red;
+  border-radius: 10px;
+  margin: 5px;
+  display: none;
+}
+
+footer {
+  border: 3px solid red;
+  border-radius: 10px;
+}
+
+#center {
+  text-align: center;
+}
+
+@media only screen and (min-width: 724px) and (max-width: 1024px) {
+  img {
+    scale: 0.8;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  div {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  main {
+    display: flex;
+    flex-direction: row;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .small {
+    height: 2vh;
+  }
+}
+
+@media only screen and (min-width: 1025px) {
+  img {
+    scale: 0.8;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  div {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  main {
+    display: flex;
+    flex-direction: row;
+  }
+
+  aside {
+    display: grid;
+  }
+
+  .small {
+    height: 2vh;
+  }
+
+  #tree {
+    border: 0px transparent;
+    height: 40vh;
+  }
+}
